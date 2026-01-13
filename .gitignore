@@ -1,0 +1,25 @@
+# C++ specific
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+*.a
+*.lib
+
+# Build directories
+build/
+bin/
+debug/
+release/
+
+# VS Code
+.vscode/
+
+.history/
+
+# OS specific
+.DS_Store
+Thumbs.db
